@@ -1,0 +1,15 @@
+CHARSET=UTF-8
+
+LotsPeremptionTab=Lots Péremption
+LotsPeremptionModuleName=Lots Péremption
+LotsPeremptionModuleDesc=Alerte sur les lots dont la date de péremption est proche
+LotsPeremptionDelayLabel=Délai d'alerte configuré : %s jours
+LotsPeremptionEditDelayHint=Modifier la constante LOTSPEREMPTION_DELAY_DAYS dans Accueil > Configuration > Divers
+LotsPeremptionNoResult=Aucun lot dont la péremption est prévue dans les %s prochains jours
+LotsPeremptionDaysLeft=Jours restants
+LotsPeremptionAction=Action
+LotsPeremptionExpired=Expiré
+LotsPeremptionStickerBadge=À sticker
+LotsPeremptionRemoveBadge=À retirer
+LotsPeremptionBatch=N° de lot
+LotsPeremptionDLC=DLC
